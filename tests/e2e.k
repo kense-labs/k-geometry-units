@@ -13,5 +13,10 @@ fn main() {
     let bad = geometry_units::convert_units(-5, 1, 2);
     assert(!bad.ok && bad.rc == 1);
     assert(geometry_units::units_diagnostic(bad.rc) == "negative_engineering_length");
+
+    let b2 = geometry_units::convert_units(10, 9, 1);
+    assert(!b2.ok && b2.rc == 2);
+    assert(geometry_units::units_diagnostic(0) == "ok");
+    assert(geometry_units::units_diagnostic(2) == "unknown_unit_code");
     print("E2E OK");
 }
