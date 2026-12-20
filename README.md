@@ -1,6 +1,6 @@
 # k-geometry-units
 
-K1840 · 工程制图单位 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1840 · 工程制图单位 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 工程制图长度单位精确整数换算（mm/cm/m/inch/ft），基于微米基准 (1 inch = 25400 um) 零浮点误差换算并拒绝非法单位或负长度。
 
@@ -11,7 +11,7 @@ K1840 · 工程制图单位 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import geometry_units;`：
 
 ```sh
-k add kense-labs/k-geometry-units --version "^0.1.0"
+k add kense-labs/k-geometry-units --version "^0.1.1"
 k lock
 k audit
 ```
