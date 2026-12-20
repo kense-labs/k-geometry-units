@@ -1,7 +1,7 @@
 namespace geometry_units;
 
 import std;
-import .internal.core;
+import .internal.geometry_units_core;
 
 struct UnitConversion {
     ok:          bool = false,
@@ -35,6 +35,6 @@ fn convert_units(val: i64, from_u: i64, to_u: i64) -> UnitConversion {
         return UnitConversion { ok: false, rc: 2, .. };
     }
     let um = val * sf;
-    let out = core::round_div(um, st);
+    let out = geometry_units_core::round_div(um, st);
     return UnitConversion { ok: true, rc: 0, value_out: out, micrometers: um };
 }

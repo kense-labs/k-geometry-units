@@ -1,4 +1,4 @@
-namespace core;
+namespace geometry_units_core;
 
 import std;
 
