@@ -10,13 +10,13 @@ struct UnitConversion {
     micrometers: i64  = 0,
 }
 
-fn units_diagnostic(rc: i64) -> const u8[:] {
+inline fn units_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "negative_engineering_length"; }
     return "unknown_unit_code";
 }
 
-fn unit_scale_um(u: i64) -> i64 {
+inline fn unit_scale_um(u: i64) -> i64 {
     if u == 1 { return 1000; }    // mm
     if u == 2 { return 10000; }   // cm
     if u == 3 { return 1000000; } // m
@@ -25,7 +25,7 @@ fn unit_scale_um(u: i64) -> i64 {
     return 0;
 }
 
-fn convert_units(val: i64, from_u: i64, to_u: i64) -> UnitConversion {
+inline fn convert_units(val: i64, from_u: i64, to_u: i64) -> UnitConversion {
     if val < 0 {
         return UnitConversion { ok: false, rc: 1, .. };
     }
